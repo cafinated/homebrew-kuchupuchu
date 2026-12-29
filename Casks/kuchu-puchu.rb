@@ -1,8 +1,8 @@
 # Homebrew cask (published in the tap https://github.com/cafinated/homebrew-kuchupuchu as Casks/kuchu-puchu.rb).
 # People run: brew tap cafinated/kuchupuchu && brew trust cafinated/kuchupuchu && brew install --cask kuchu-puchu
 cask "kuchu-puchu" do
-  version "0.22.0"
-  sha256 "8eacdbcb5be3488f76a88c91f7e5e0bb4a7fae29b9413596414ce98f9f230455"
+  version "0.22.1"
+  sha256 "448e9e42c011551144a2ffd6542fae44190f3e0ae5a93127d91a50f1f3583707"
 
   url "https://kuchupuchu.me/Kuchu-Puchu-Mac-#{version}.dmg"
   name "Kuchu Puchu"
